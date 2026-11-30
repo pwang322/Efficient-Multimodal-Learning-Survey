@@ -192,6 +192,7 @@ These strategies transform multimodal execution from static processing to a dyna
 7. 2024_NeurIPS_Efficient large multi-modal models via visual context compression [arXiv](https://arxiv.org/abs/2406.20092)
 8. 2024_NeurIPS_Deepstack: Deeply stacking visual tokens is surprisingly simple and effective for lmms [arXiv](https://arxiv.org/abs/2406.04334)
 9. 2024_arXiv_FlashSloth: Lightning Multimodal Large Language Models via Embedded Visual Compression [arXiv](https://arxiv.org/abs/2412.04317)
+10. 2026_NeurIPS_LensVLM: Selective Context Expansion for Compressed Visual Representation of Text [arXiv](https://arxiv.org/abs/2605.07019)
 
 ### Pruning
 1. 2024_MM_Large multimodal model compression via iterative efficient pruning and distillation [arXiv](https://arxiv.org/abs/2312.05795)
